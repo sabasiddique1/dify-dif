@@ -1,0 +1,308 @@
+[
+  {
+    "query": "What is the Ready 2 Dink Ambassador Program?",
+    "relevant_ids": [
+      "ambassador_program_rules__chunk_0",
+      "ambassador_program_rules__chunk_1",
+      "ambassador_program_rules__chunk_2"
+    ]
+  },
+  {
+    "query": "How does referral verification work?",
+    "relevant_ids": [
+      "ambassador_program_rules__chunk_1",
+      "ambassador_program_rules__chunk_4"
+    ]
+  },
+  {
+    "query": "What reward is given at Tier 3?",
+    "relevant_ids": [
+      "ambassador_program_rules__chunk_2"
+    ]
+  },
+  {
+    "query": "What happens after 200 referrals?",
+    "relevant_ids": [
+      "ambassador_program_rules__chunk_3"
+    ]
+  },
+  {
+    "query": "What does the Ambassador Dashboard show?",
+    "relevant_ids": [
+      "ambassador_program_rules__chunk_3"
+    ]
+  },
+  {
+    "query": "Does the program allow cheating referrals?",
+    "relevant_ids": [
+      "ambassador_program_rules__chunk_4"
+    ]
+  },
+  {
+    "query": "Who is eligible for the ambassador program?",
+    "relevant_ids": [
+      "ambassador_program_rules__chunk_4"
+    ]
+  },
+  {
+    "query": "Summarize the ambassador program",
+    "relevant_ids": [
+      "ambassador_program_rules__chunk_0",
+      "ambassador_program_rules__chunk_1",
+      "ambassador_program_rules__chunk_2",
+      "ambassador_program_rules__chunk_3",
+      "ambassador_program_rules__chunk_4"
+    ]
+  },
+  {
+    "query": "What is the kitchen in pickleball?",
+    "relevant_ids": [
+      "ashe_training_1_chunk_0",
+      "ashe_training_1_chunk_1"
+    ]
+  },
+  {
+    "query": "What is the two-bounce rule?",
+    "relevant_ids": [
+      "ashe_training_1_chunk_0",
+      "ashe_training_1_chunk_1"
+    ]
+  },
+  {
+    "query": "Can I step in the kitchen?",
+    "relevant_ids": [
+      "ashe_training_1_chunk_1"
+    ]
+  },
+  {
+    "query": "How high is the pickleball net?",
+    "relevant_ids": [
+      "ashe_training_1_chunk_3"
+    ]
+  },
+  {
+    "query": "How do you score points in pickleball?",
+    "relevant_ids": [
+      "ashe_training_1_chunk_5",
+      "ashe_training_1_chunk_6"
+    ]
+  },
+  {
+    "query": "What is the complete score call format?",
+    "relevant_ids": [
+      "ashe_training_1_chunk_6"
+    ]
+  },
+  {
+    "query": "What is a dink?",
+    "relevant_ids": [
+      "ashe_training_1_chunk_11"
+    ]
+  },
+  {
+    "query": "What is a third shot drop?",
+    "relevant_ids": [
+      "ashe_training_1_chunk_11",
+      "ashe_training_1_chunk_42",
+      "ashe_training_1_chunk_43"
+    ]
+  },
+  {
+    "query": "Where is the best position to play in pickleball?",
+    "relevant_ids": [
+      "ashe_training_1_chunk_12"
+    ]
+  },
+  {
+    "query": "Who invented pickleball?",
+    "relevant_ids": [
+      "ashe_training_1_chunk_14",
+      "ashe_leaning_2_chunk_0"
+    ]
+  },
+  {
+    "query": "What is the difference between indoor and outdoor pickleballs?",
+    "relevant_ids": [
+      "ashe_training_1_chunk_15",
+      "ashe_training_1_chunk_27"
+    ]
+  },
+  {
+    "query": "Do I need special shoes for pickleball?",
+    "relevant_ids": [
+      "ashe_training_1_chunk_16",
+      "ashe_training_1_chunk_28",
+      "ashe_training_1_chunk_29",
+      "ashe_training_1_chunk_30",
+      "ashe_training_1_chunk_31",
+      "ashe_training_1_chunk_32"
+    ]
+  },
+  {
+    "query": "How was pickleball invented?",
+    "relevant_ids": [
+      "ashe_leaning_2_chunk_0",
+      "ashe_leaning_2_chunk_1"
+    ]
+  },
+  {
+    "query": "Why is it called pickleball?",
+    "relevant_ids": [
+      "ashe_leaning_2_chunk_2"
+    ]
+  },
+  {
+    "query": "When did pickleball become popular in the United States?",
+    "relevant_ids": [
+      "ashe_leaning_2_chunk_3",
+      "ashe_leaning_2_chunk_4",
+      "ashe_leaning_2_chunk_18",
+      "ashe_leaning_2_chunk_20"
+    ]
+  },
+  {
+    "query": "Who is Ben Johns?",
+    "relevant_ids": [
+      "ashe_leaning_2_chunk_5",
+      "ashe_leaning_2_chunk_6",
+      "ashe_leaning_2_chunk_10",
+      "ashe_leaning_2_chunk_11"
+    ]
+  },
+  {
+    "query": "Who is Anna Leigh Waters?",
+    "relevant_ids": [
+      "ashe_leaning_2_chunk_7",
+      "ashe_leaning_2_chunk_8",
+      "ashe_leaning_2_chunk_14",
+      "ashe_leaning_2_chunk_15"
+    ]
+  },
+  {
+    "query": "What are the current pickleball participation trends?",
+    "relevant_ids": [
+      "ashe_leaning_2_chunk_18",
+      "ashe_leaning_2_chunk_19",
+      "ashe_leaning_2_chunk_20",
+      "ashe_leaning_2_chunk_21",
+      "ashe_leaning_2_chunk_22"
+    ]
+  },
+  {
+    "query": "What are some unwritten rules of pickleball etiquette?",
+    "relevant_ids": [
+      "ashe_leaning_2_chunk_23",
+      "ashe_leaning_2_chunk_24",
+      "ashe_leaning_2_chunk_25",
+      "ashe_leaning_2_chunk_26",
+      "ashe_leaning_2_chunk_27",
+      "ashe_leaning_2_chunk_28"
+    ]
+  },
+  {
+    "query": "What behavior is prohibited in the Ready 2 Dink community guidelines?",
+    "relevant_ids": [
+      "community_guide_lines_r2d_chunk_0",
+      "community_guide_lines_r2d_chunk_1",
+      "community_guide_lines_r2d_chunk_3"
+    ]
+  },
+  {
+    "query": "What should happen if there is doubt about a call?",
+    "relevant_ids": [
+      "community_guide_lines_r2d_chunk_1"
+    ]
+  },
+  {
+    "query": "How quickly should match scores be submitted?",
+    "relevant_ids": [
+      "community_guide_lines_r2d_chunk_2"
+    ]
+  },
+  {
+    "query": "What consequences can happen for violating community guidelines?",
+    "relevant_ids": [
+      "community_guide_lines_r2d_chunk_3"
+    ]
+  },
+  {
+    "query": "What is the Ready 2 Dink Elite 5 Coaching Program?",
+    "relevant_ids": [
+      "coaching_program_r2d_chunk_0",
+      "coaching_program_r2d_chunk_1"
+    ]
+  },
+  {
+    "query": "What qualifications must Elite 5 coaches have?",
+    "relevant_ids": [
+      "coaching_program_r2d_chunk_1",
+      "coaching_program_r2d_chunk_6",
+      "coaching_program_r2d_chunk_19"
+    ]
+  },
+  {
+    "query": "What benefits do players get in the Elite 5 Coaching Program?",
+    "relevant_ids": [
+      "coaching_program_r2d_chunk_2",
+      "coaching_program_r2d_chunk_9",
+      "coaching_program_r2d_chunk_10",
+      "coaching_program_r2d_chunk_11"
+    ]
+  },
+  {
+    "query": "How does the 15 percent discount work in the coaching program?",
+    "relevant_ids": [
+      "coaching_program_r2d_chunk_2",
+      "coaching_program_r2d_chunk_7",
+      "coaching_program_r2d_chunk_10",
+      "coaching_program_r2d_chunk_20"
+    ]
+  },
+  {
+    "query": "What is the free 30-minute assessment?",
+    "relevant_ids": [
+      "coaching_program_r2d_chunk_2",
+      "coaching_program_r2d_chunk_10",
+      "coaching_program_r2d_chunk_11",
+      "coaching_program_r2d_chunk_15",
+      "coaching_program_r2d_chunk_21"
+    ]
+  },
+  {
+    "query": "What is the subscription fee for coaches?",
+    "relevant_ids": [
+      "coaching_program_r2d_chunk_5",
+      "coaching_program_r2d_chunk_18",
+      "coaching_program_r2d_chunk_22"
+    ]
+  },
+  {
+    "query": "What happens if a coach stops paying the subscription?",
+    "relevant_ids": [
+      "coaching_program_r2d_chunk_5",
+      "coaching_program_r2d_chunk_18"
+    ]
+  },
+  {
+    "query": "How many coaches are allowed in one area in Elite 5?",
+    "relevant_ids": [
+      "coaching_program_r2d_chunk_4",
+      "coaching_program_r2d_chunk_9",
+      "coaching_program_r2d_chunk_17"
+    ]
+  },
+  {
+    "query": "What happens if a coach violates Elite 5 rules?",
+    "relevant_ids": [
+      "coaching_program_r2d_chunk_23"
+    ]
+  },
+  {
+    "query": "Does the ambassador program mention a minimum age requirement?",
+    "relevant_ids": []
+  },
+  {
+    "query": "Does the ambassador program mention a refund policy?",
+    "relevant_ids": []
+  }
+]

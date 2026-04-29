@@ -1,0 +1,61 @@
+[
+  {
+    "query": "What percentage is shown in the pie chart?",
+    "expected_sources": [
+      "data/raw/pdfs/sv600_c_automatic.pdf",
+      "data/raw/pdfs/sv600_m_automatic.pdf"
+    ],
+    "expected_terms_any": [
+      "satisfaction rating to new product",
+      "very good",
+      "47"
+    ]
+  },
+  {
+    "query": "What percentage of users rated the product as very good?",
+    "expected_sources": [
+      "data/raw/pdfs/sv600_c_automatic.pdf",
+      "data/raw/pdfs/sv600_m_automatic.pdf"
+    ],
+    "expected_terms_any": [
+      "very good",
+      "47"
+    ]
+  },
+  {
+    "query": "List all satisfaction categories with their respective percentages.",
+    "expected_sources": [
+      "data/raw/pdfs/sv600_c_automatic.pdf",
+      "data/raw/pdfs/sv600_m_automatic.pdf"
+    ],
+    "expected_terms_any": [
+      "satisfaction rating to new product",
+      "very good",
+      "good",
+      "bad"
+    ]
+  },
+  {
+    "query": "Which category has the highest percentage in the pie chart?",
+    "expected_sources": [
+      "data/raw/pdfs/sv600_c_automatic.pdf",
+      "data/raw/pdfs/sv600_m_automatic.pdf"
+    ],
+    "expected_terms_any": [
+      "very good",
+      "47"
+    ]
+  },
+  {
+    "query": "What percentage corresponds to the good rating?",
+    "expected_sources": [
+      "data/raw/pdfs/sv600_c_automatic.pdf",
+      "data/raw/pdfs/sv600_m_automatic.pdf"
+    ],
+    "expected_terms_any": [
+      "good",
+      "26",
+      "20"
+    ]
+  }
+]
